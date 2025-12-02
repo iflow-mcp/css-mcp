@@ -1,5 +1,5 @@
 {
-  "name": "css-mcp",
+  "name": "@iflow-mcp/css-mcp",
   "version": "1.3.0",
   "description": "An MCP server for CSS documentation from MDN and comprehensive CSS code analysis",
   "type": "module",
